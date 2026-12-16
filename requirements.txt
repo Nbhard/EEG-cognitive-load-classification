@@ -1,0 +1,7 @@
+mne==1.13.2
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+statsmodels
